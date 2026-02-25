@@ -1,0 +1,253 @@
+/* ==== ESTILO GERAL ==== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #0a0a0a;
+    background-image: url('https://4kwallpapers.com/images/wallpapers/billie-eilish-1920x1080-11500.jpg');
+    background-size: cover;        /* Faz a imagem cobrir toda a tela */
+    background-repeat: no-repeat;  /* Impede que a imagem se repita */
+    background-position: center;   /* Centraliza a imagem */
+    background-attachment: fixed;  /* Deixa o fundo fixo ao rolar a página */
+    color: #c8f560;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+/* ==== HEADER ==== */
+header {
+    background-color: #111;
+    color: #c8f560;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #2bff88;
+    transition: background-color 0.3s ease;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin: 0;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px #9fff3f;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #9fff3f;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* ==== MAIN ==== */
+main {
+    flex: 1;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* ==== FORMULÁRIO ==== */
+.formulario {
+    background-color: #141414;
+    border: 1px solid #2bff88;
+    border-radius: 10px;
+    padding: 30px;
+    width: 320px;
+    margin: 0 auto 40px auto;
+    box-shadow: 0 0 20px #1aff66;
+}
+
+.formulario h2 {
+    color: #c8f560;
+    text-shadow: 0 0 10px #9fff3f;
+}
+
+.formulario input {
+    width: 90%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #1aff66;
+    border-radius: 5px;
+    background-color: #0f0f0f;
+    color: #c8f560;
+}
+
+.formulario input::placeholder {
+    color: #6aff70;
+}
+
+.formulario button {
+    background-color: #1aff66;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: #9fff3f;
+}
+
+/* ==== RANKING ==== */
+.mais-info {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.mais-info h2 {
+    color: #9fff3f;
+    text-shadow: 0 0 10px #2bff88;
+}
+
+.btn-toggle {
+    background-color: #1aff66;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-toggle:hover {
+    background-color: #9fff3f;
+}
+
+.area-ranking {
+    display: none;
+    margin-top: 20px;
+    background-color: #101010;
+    border: 1px solid #1aff66;
+    border-radius: 10px;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+    text-align: left;
+    color: #9fff3f;
+}
+
+.area-ranking.ativo {
+    display: block;
+    animation: aparecer 0.6s ease-in-out;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+#div1 {
+    background-color: #111;
+    border: 1px solid #1aff66;
+    color: #9fff3f;
+    width: 250px;
+    margin: 30px auto;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#div1:hover {
+    background-color: #1aff66;
+    color: #000;
+    transform: scale(1.05);
+}
+
+#interativo {
+    color: #c8f560;
+    font-size: 1.1em;
+    text-shadow: 0 0 6px #9fff3f;
+}
+
+/* ==== FOOTER ==== */
+footer {
+    background-color: #111;
+    color: #9fff3f;
+    text-align: center;
+    padding: 15px;
+    border-top: 2px solid #2bff88;
+}
+
+
+
+
+
+/* ==== LAYOUT PRINCIPAL ==== */
+.layout {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.principal {
+    flex: 2;
+    max-width: 800px;
+    text-align: center;
+}
+
+.img-principal {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 30px #1aff66;
+}
+
+.principal h2 {
+    margin-top: 20px;
+    color: #9fff3f;
+    text-shadow: 0 0 10px #2bff88;
+}
+
+.principal p {
+    color: #c8f560;
+    margin-top: 10px;
+    font-size: 1.1em;
+}
+
+/* ==== NOTÍCIAS LATERAIS ==== */
+.noticias-laterais {
+    flex: 1;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.noticia-lateral {
+    background-color: #111;
+    border: 1px solid #1aff66;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: left;
+    color: #9fff3f;
+    transition: transform 0.3s ease;
+}
+
+.noticia-lateral:hover {
+    transform: scale(1.05);
+}
+
+.noticia-lateral img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
